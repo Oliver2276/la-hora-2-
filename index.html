@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>¿A qué hora vas?</title>
+</head>
+<body>
+
+  <h1>Apreta aquí abajo para saber a qué hora vas Oliver a lo de Jesi!</h1>
+  <button onclick="askTime()">Haz clic para adivinar la hora</button>
+
+  <script>
+    function askTime() {
+      // Usamos prompt para preguntar a qué hora va Oli a lo de Jesi
+      let time = prompt("¿A qué hora va Oli a lo de Jesi?");
+
+      // Comprobamos si la respuesta es correcta
+      if (time === "10:30") {
+        alert("¡Felicitaciones! Adivinaste la hora correcta: 10:30.");
+        
+        // Ahora preguntamos la segunda hora
+        let secondTime = prompt("Ahora, ¿A qué hora tiene que ir Oliver a lo de Meli?");
+        
+        // Comprobamos si la respuesta es correcta
+        if (secondTime === "17:45") {
+          alert("¡Felicitaciones! Adivinaste la hora correcta para Oliver: 17:45.");
+        } else if (secondTime) {
+          alert("No adivinaste, la hora correcta era las 17:45.");
+        } else {
+          alert("No has ingresado ninguna hora.");
+        }
+        
+      } else if (time) {
+        alert("No adivinaste, era las 10:30.");
+      } else {
+        alert("No has ingresado ninguna hora.");
+      }
+    }
+  </script>
+
+</body>
+</html>
